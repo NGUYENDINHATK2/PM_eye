@@ -1,4 +1,4 @@
-# PM_Eye
+# PM_Eye PROJECT MANAGER
 
 > Tool quản lý **Dự án · Nhân sự · Chi phí vận hành** cho PM/leader.
 > Nhìn 1 phát biết ai burn, ai rảnh, dự án nào sắp vượt budget — có lý do để nói với sếp và điều chỉnh nhanh.
