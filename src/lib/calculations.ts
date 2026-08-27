@@ -266,8 +266,9 @@ export function loadStatus(load: number): LoadStatus {
   if (load === 0) return "idle";
   if (load < 0.5) return "underused";
   if (load <= 1.0) return "healthy";
-  if (load <= 1.2) return "overloaded";
-  return "critical";
+  // Treat 100–120% as burnout and >120% as only "light overload"
+  if (load <= 1.2) return "critical";
+  return "overloaded";
 }
 
 export function loadStatusColor(s: LoadStatus): string {
